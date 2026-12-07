@@ -1,5 +1,7 @@
 # Knowledge Vault
 
+[한국어 문서](README.ko.md) | **Documentation:** English | **Application UI:** Korean
+
 A lightweight searchable knowledge store for organising work notes, recurring solutions, and reference materials.
 
 Knowledge entries can be grouped by category, tagged, searched, and linked to file attachments. The project includes a browser interface and a command-line client.
