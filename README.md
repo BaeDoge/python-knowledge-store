@@ -16,6 +16,12 @@ Knowledge entries can be grouped by category, tagged, searched, and linked to fi
 - Search and inspect entries through the CLI
 - Back up the SQLite database and attachment files
 
+## Architecture
+
+![Knowledge Vault architecture](docs/diagrams/knowledge-vault-architecture.svg)
+
+The browser and CLI use the same FastAPI service. Entries and full-text indexes live in SQLite/FTS5, while attachment binaries are stored separately under the data directory. Backups must include both the database and its attachments.
+
 ## Technology
 
 | Area | Stack |
